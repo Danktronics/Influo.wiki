@@ -15,3 +15,4 @@ Procedures array (`project.procedures`) should contain an object with:
 * `condition` - Must be set to `automatic` (Means the procedure will run automatically if an update is detected)
 * `deploy_path` - Path to download repositories to (overrides root deploy path)
 * `branches` - Repository branches this procedure applies to
+* `log` - Logging format for child processes that qualify for this procedure
